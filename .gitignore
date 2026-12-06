@@ -1,0 +1,33 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java / Maven / Gradle
+target/
+build/
+*.class
+*.jar
+.mvn/wrapper/maven-wrapper.jar
+
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Docker / 本地数据
+docker/data/
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 敏感信息
+.env
+*.local

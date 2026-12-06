@@ -1,0 +1,58 @@
+services:
+  emqx:
+    image: emqx/emqx:5.8
+    container_name: aiot-emqx
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+      - "8083:8083"
+      - "18083:18083"
+    environment:
+      TZ: Asia/Shanghai
+
+  tdengine:
+    image: tdengine/tdengine:3.3.2.0
+    container_name: aiot-tdengine
+    restart: unless-stopped
+    ports:
+      - "6030:6030"
+      - "6041:6041"
+    environment:
+      TZ: Asia/Shanghai
+      TAOS_FQDN: tdengine
+
+  mysql:
+    image: mysql:8.0
+    container_name: aiot-mysql
+    restart: unless-stopped
+    ports:
+      - "13306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: aiot_root_2026
+      TZ: Asia/Shanghai
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+
+  redis:
+    image: redis:7-alpine
+    container_name: aiot-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    command: redis-server --appendonly yes
+
+  thingsboard:
+    image: thingsboard/tb-postgres:4.2
+    container_name: aiot-thingsboard
+    restart: unless-stopped
+    ports:
+      - "8080:9090"
+    environment:
+      TB_QUEUE_TYPE: in-memory
+      TZ: Asia/Shanghai
+    volumes:
+      - tb-data:/data
+      - tb-logs:/var/log/thingsboard
+
+volumes:
+  tb-data:
+  tb-logs:
