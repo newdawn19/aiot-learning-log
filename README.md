@@ -31,7 +31,7 @@
 | 5 转型 | W21–24 | 24 | 简历、面试、内部转岗、谈薪 | 目标岗位 offer |
 | 副线 E | 穿插 W1/W6–10 | 12 | ESP32、C++ 速补、FreeRTOS、设备端 MQTT、OTA | `esp32-telemetry-node` |
 
-每个课时的详细编排见 [AIoT转型作战计划-24周144课时.md](../WorkBuddy/2026-12-04-10-22-23/AIoT转型作战计划-24周144课时.md)（本地文档）。嵌入式副线详见 [notes/embedded-cpp-roadmap.md](notes/embedded-cpp-roadmap.md)。
+每个课时的详细编排见 [AIoT转型作战计划-24周144课时.md](AIoT转型作战计划-24周144课时.md)（含硬件采购清单，已同步腾讯文档）。嵌入式副线详见 [notes/embedded-cpp-roadmap.md](notes/embedded-cpp-roadmap.md)。
 
 ## 三、作品仓库（边学边建）
 
